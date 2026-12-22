@@ -4,4 +4,4 @@ Research on memory-efficient hyperdimensional computing using PCA and reduced-wi
 
 **Authors:** Abhinav Gupta, Kevin Sam, Dr. Irfan Khan
 
-[View the paper](./hdc_memory_matched_pca_comparison.pdf)
+[View the paper](./memory-matched-hdc-classification.pdf)
